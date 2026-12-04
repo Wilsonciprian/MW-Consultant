@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NW Contractor LLC — Managed File Transfer (MFT) &amp; FileNet Consulting</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              navy: '#0B192C',
+              slate: '#1E293B',
+              teal: '#0F766E',
+              tealLight: '#14B8A6',
+            },
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-teal-100 selection:text-teal-900">
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Brand Name -->
+      <a href="#top" class="flex items-center gap-2.5 group focus:outline-none">
+        <span class="w-9 h-9 rounded-lg bg-brand-navy text-teal-400 flex items-center justify-center font-bold text-sm tracking-tight shadow-sm group-hover:bg-slate-800 transition-colors">
+          NW
+        </span>
+        <div class="leading-tight">
+          <span class="block font-bold text-slate-900 text-base tracking-tight">NW Contractor LLC</span>
+          <span class="hidden sm:block text-[11px] font-medium text-slate-500 uppercase tracking-wider">MFT &amp; FileNet Consulting</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="#services" class="hover:text-teal-700 transition-colors py-2">Services</a>
+        <a href="#approach" class="hover:text-teal-700 transition-colors py-2">Approach</a>
+        <a href="#contact" class="hover:text-teal-700 transition-colors py-2">Contact</a>
+      </nav>
+
+      <!-- Header CTA & Mobile Menu Button -->
+      <div class="flex items-center gap-2.5">
+        <a
+          href="#contact"
+          data-preset-type="10-Min Intro Call"
+          class="preset-trigger inline-flex items-center justify-center rounded-lg bg-teal-700 hover:bg-teal-800 active:bg-teal-900 text-white text-xs sm:text-sm font-semibold px-3.5 sm:px-4 py-2.5 shadow-sm transition-all"
+        >
+          Request 10-Min Intro
+        </a>
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+          class="md:hidden p-2.5 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors"
+        >
+          <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-1">
+      <a href="#services" class="mobile-nav-link block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-100">Services</a>
+      <a href="#approach" class="mobile-nav-link block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-100">Approach</a>
+      <a href="#contact" class="mobile-nav-link block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-100">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative bg-brand-navy text-white overflow-hidden">
+      <!-- Subtle geometric accent background -->
+      <div class="absolute inset-0 pointer-events-none opacity-20" aria-hidden="true">
+        <div class="w-full h-full" style="background-image: radial-gradient(#2dd4bf 1px, transparent 1px); background-size: 28px 28px;"></div>
+      </div>
+
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 rounded-full bg-teal-950/90 border border-teal-700/60 px-3.5 py-1.5 text-xs font-medium text-teal-300 mb-6">
+            <span class="w-2 h-2 rounded-full bg-teal-400"></span>
+            B2B Specialized Consulting &bull; NW Contractor LLC
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-[1.15]">
+            Secure, Reliable File-Transfer &amp; FileNet Consulting for Growing Teams
+          </h1>
+
+          <p class="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+            Backed by <strong class="text-white font-semibold">5+ years of regulated healthcare and MCO file-movement experience</strong>, NW Contractor LLC helps organizations migrate, automate, and untangle mission-critical file transfers and IBM FileNet workflows—without the overhead of a full-time hire.
+          </p>
+
+          <!-- Primary CTA & Secondary Link -->
+          <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-3.5">
+            <a
+              href="#contact"
+              data-preset-type="10-Min Intro Call"
+              class="preset-trigger inline-flex items-center justify-center rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-semibold text-sm sm:text-base px-6 py-3.5 shadow-md transition-all"
+            >
+              Book a 10-Minute Intro
+              <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+            <a
+              href="#services"
+              class="inline-flex items-center justify-center rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-medium text-sm sm:text-base px-5 py-3.5 transition-colors"
+            >
+              Explore Capabilities
+            </a>
+          </div>
+
+          <!-- Key Trust Highlights -->
+          <div class="mt-10 pt-8 border-t border-slate-800 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
+            <div class="flex items-start gap-3">
+              <div class="mt-0.5 w-8 h-8 rounded-lg bg-teal-500/15 border border-teal-400/30 text-teal-300 flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm font-semibold text-white">HIPAA &amp; Audit-Ready</p>
+                <p class="text-xs text-slate-400 mt-0.5">Encryption, access controls &amp; clear traceability</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="mt-0.5 w-8 h-8 rounded-lg bg-teal-500/15 border border-teal-400/30 text-teal-300 flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm font-semibold text-white">Evening &amp; Weekend Cutovers</p>
+                <p class="text-xs text-slate-400 mt-0.5">Low-impact maintenance &amp; migration windows</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="mt-0.5 w-8 h-8 rounded-lg bg-teal-500/15 border border-teal-400/30 text-teal-300 flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm font-semibold text-white">Fixed-Scope or Retainers</p>
+                <p class="text-xs text-slate-400 mt-0.5">Defined sprints or ongoing specialist backing</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 sm:py-24 bg-slate-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="text-xs font-bold uppercase tracking-widest text-teal-700">Consulting Services</p>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-bold text-slate-900 tracking-tight">
+            Focused Expertise Where File Movement Matters Most
+          </h2>
+          <p class="mt-3 text-slate-600 text-base leading-relaxed">
+            Whether you run an enterprise IT team, support healthcare or financial partners, or subcontract specialized integration work, NW Contractor LLC steps in with practical, production-minded engineering.
+          </p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          <!-- Service 1: Migrations & Upgrades -->
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm hover:border-teal-600/40 hover:shadow-md transition-all flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-slate-100 text-teal-700 flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900">File-Transfer Migrations &amp; Upgrades</h3>
+              <p class="mt-2.5 text-sm sm:text-base text-slate-600 leading-relaxed">
+                Transition brittle legacy scripts, ad-hoc cron jobs, or aging on-premises setups to modern Managed File Transfer (MFT) or hybrid architectures with structured cutover plans and minimal disruption.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs font-medium text-slate-500">Legacy-to-MFT &bull; Platform Upgrades</span>
+              <a href="#contact" data-preset-type="Migration" class="preset-trigger text-xs font-semibold text-teal-700 hover:text-teal-800">
+                Discuss Migration &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 2: Partner Integrations & Workflow Automation -->
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm hover:border-teal-600/40 hover:shadow-md transition-all flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-slate-100 text-teal-700 flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900">Partner Integrations &amp; Workflow Automation</h3>
+              <p class="mt-2.5 text-sm sm:text-base text-slate-600 leading-relaxed">
+                Stand up and harden SFTP, EDI, and external partner feeds with automated schedules, validation checks, alerting, and resilient error/retry handling so silent file failures never slip through.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs font-medium text-slate-500">SFTP / EDI Feeds &bull; Error &amp; Retry Logic</span>
+              <a href="#contact" data-preset-type="Partner Integration" class="preset-trigger text-xs font-semibold text-teal-700 hover:text-teal-800">
+                Plan Integration &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 3: FileNet & Document Movement Engineering -->
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm hover:border-teal-600/40 hover:shadow-md transition-all flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-slate-100 text-teal-700 flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" />
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900">FileNet &amp; Document Movement Engineering</h3>
+              <p class="mt-2.5 text-sm sm:text-base text-slate-600 leading-relaxed">
+                Resolve IBM FileNet ingestion delays, routing bottlenecks, and document-movement throughput issues while keeping metadata, permissions, and downstream processing aligned.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs font-medium text-slate-500">Ingestion &amp; Routing &bull; Bottleneck Resolution</span>
+              <a href="#contact" data-preset-type="FileNet Bottleneck" class="preset-trigger text-xs font-semibold text-teal-700 hover:text-teal-800">
+                Address Bottleneck &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 4: Defined Projects & Retainer Support -->
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm hover:border-teal-600/40 hover:shadow-md transition-all flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-slate-100 text-teal-700 flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900">Defined Projects &amp; Retainer Support</h3>
+              <p class="mt-2.5 text-sm sm:text-base text-slate-600 leading-relaxed">
+                Engage NW Contractor LLC for targeted health checks and audits, focused implementation sprints, or predictable retainer backing—including evening and weekend cutover windows.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs font-medium text-slate-500">Audits &amp; Sprints &bull; Off-Hours Cutovers</span>
+              <a href="#contact" data-preset-type="Retainer/Audit" class="preset-trigger text-xs font-semibold text-teal-700 hover:text-teal-800">
+                Explore Retainer &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why NW Contractor LLC / Approach Section -->
+    <section id="approach" class="py-16 sm:py-24 bg-white border-y border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <!-- Left Column: Overview -->
+          <div class="lg:col-span-5">
+            <p class="text-xs font-bold uppercase tracking-widest text-teal-700">How We Work</p>
+            <h2 class="mt-2 text-2xl sm:text-4xl font-bold text-slate-900 tracking-tight">
+              Specialist B2B Execution Without Full-Time Overhead
+            </h2>
+            <p class="mt-4 text-slate-600 text-sm sm:text-base leading-relaxed">
+              Many organizations don’t need a full-time MFT or FileNet engineer sitting idle between initiatives—yet a single misconfigured transfer or broken feed can stall operations or trigger compliance headaches.
+            </p>
+            <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+              NW Contractor LLC operates as a focused B2B partner: clear scope, transparent deliverables, strong security hygiene, and practical off-hours availability for cutovers and testing.
+            </p>
+          </div>
+
+          <!-- Right Column: 3 Core Pillars -->
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-5">
+            <div class="rounded-2xl bg-slate-50 border border-slate-200/90 p-6 flex flex-col sm:flex-row sm:items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-brand-navy text-teal-400 font-bold text-sm flex items-center justify-center shrink-0">
+                01
+              </div>
+              <div>
+                <h3 class="text-base font-bold text-slate-900">Security &amp; Audit Trails First</h3>
+                <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">
+                  Built on disciplined habits from regulated MCO file operations—emphasizing encrypted transport, least-privilege access, clear logging, and verifiable handoffs that hold up under scrutiny.
+                </p>
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-slate-50 border border-slate-200/90 p-6 flex flex-col sm:flex-row sm:items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-brand-navy text-teal-400 font-bold text-sm flex items-center justify-center shrink-0">
+                02
+              </div>
+              <div>
+                <h3 class="text-base font-bold text-slate-900">Clear Deliverables &amp; Defined Scope</h3>
+                <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">
+                  Every engagement centers on concrete outcomes—documented workflows, tested partner feeds, resolved bottlenecks, or scheduled cutovers—so your team knows exactly what is being delivered.
+                </p>
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-slate-50 border border-slate-200/90 p-6 flex flex-col sm:flex-row sm:items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-brand-navy text-teal-400 font-bold text-sm flex items-center justify-center shrink-0">
+                03
+              </div>
+              <div>
+                <h3 class="text-base font-bold text-slate-900">Flexible Project &amp; Retainer Cadence</h3>
+                <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">
+                  Structured around defined project milestones or ongoing retainer support, with dedicated evening and weekend blocks ideal for low-risk cutovers, migrations, and validation.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Contact / Intro Request Section -->
+    <section id="contact" class="py-16 sm:py-24 bg-slate-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mx-auto text-center">
+          <p class="text-xs font-bold uppercase tracking-widest text-teal-700">Start a Conversation</p>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-bold text-slate-900 tracking-tight">
+            Request a 10-Minute Intro
+          </h2>
+          <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+            Share a few details about your upcoming file-transfer migration, partner integration backlog, or FileNet bottleneck to schedule a quick technical fit check.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Left: Form Card -->
+          <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+            <form id="intro-form" novalidate class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="full-name" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                    Your Name <span class="text-rose-600">*</span>
+                  </label>
+                  <input
+                    id="full-name"
+                    name="name"
+                    type="text"
+                    required
+                    placeholder="Jordan Taylor"
+                    class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-teal-600 focus:ring-2 focus:ring-teal-600/20 outline-none transition"
+                  />
+                </div>
+
+                <div>
+                  <label for="company-name" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                    Company / Organization <span class="text-rose-600">*</span>
+                  </label>
+                  <input
+                    id="company-name"
+                    name="company"
+                    type="text"
+                    required
+                    placeholder="Northstar Health Partners"
+                    class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-teal-600 focus:ring-2 focus:ring-teal-600/20 outline-none transition"
+                  />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="work-email" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                    Work Email <span class="text-rose-600">*</span>
+                  </label>
+                  <input
+                    id="work-email"
+                    name="email"
+                    type="email"
+                    required
+                    placeholder="jtaylor@northstarhealth.example"
+                    class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-teal-600 focus:ring-2 focus:ring-teal-600/20 outline-none transition"
+                  />
+                </div>
+
+                <div>
+                  <label for="engagement-type" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                    Engagement Type <span class="text-rose-600">*</span>
+                  </label>
+                  <select
+                    id="engagement-type"
+                    name="engagementType"
+                    class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-teal-600 focus:ring-2 focus:ring-teal-600/20 outline-none transition"
+                  >
+                    <option value="Migration">Migration (Legacy / On-Prem to MFT)</option>
+                    <option value="Partner Integration">Partner Integration (SFTP / EDI / Automation)</option>
+                    <option value="FileNet Bottleneck">FileNet Bottleneck (Routing / Ingestion / Performance)</option>
+                    <option value="Retainer/Audit">Retainer / Audit (Defined Sprint or Cutover Support)</option>
+                    <option value="10-Min Intro Call">10-Min Intro Call</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="project-message" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                  Project Context or Bottleneck <span class="text-rose-600">*</span>
+                </label>
+                <textarea
+                  id="project-message"
+                  name="message"
+                  rows="4"
+                  required
+                  placeholder="Share a brief note on your timeline, file transfer or FileNet workflow, or target cutover window..."
+                  class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-teal-600 focus:ring-2 focus:ring-teal-600/20 outline-none transition"
+                ></textarea>
+              </div>
+
+              <!-- Validation Error Message Box -->
+              <div id="form-error" role="alert" class="hidden rounded-xl bg-rose-50 border border-rose-200 px-4 py-3 text-sm text-rose-800"></div>
+
+              <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pt-1">
+                <p class="text-xs text-slate-500">
+                  Direct B2B inquiries only &bull; No obligation intro call
+                </p>
+                <button
+                  type="submit"
+                  class="inline-flex items-center justify-center rounded-xl bg-teal-700 hover:bg-teal-800 active:bg-teal-900 text-white font-semibold text-sm px-6 py-3 shadow-sm transition-all cursor-pointer"
+                >
+                  Send Intro Request
+                </button>
+              </div>
+            </form>
+
+            <!-- Instant Confirmation Banner (Hidden until valid submission) -->
+            <div id="confirmation-box" class="hidden mt-6 rounded-2xl bg-teal-50/90 border border-teal-200 p-5 sm:p-6">
+              <div class="flex items-start gap-3">
+                <div class="w-7 h-7 rounded-full bg-teal-700 text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <div class="flex-1 min-w-0">
+                  <h3 class="text-sm sm:text-base font-bold text-teal-950">
+                    Intro Request Ready for NW Contractor LLC
+                  </h3>
+                  <p id="confirmation-details" class="mt-1 text-xs sm:text-sm text-teal-900/85"></p>
+                  <div class="mt-3 flex flex-wrap items-center gap-2.5">
+                    <a
+                      id="mailto-action"
+                      href="mailto:contact@nwcontractorllc.example"
+                      class="inline-flex items-center justify-center rounded-lg bg-teal-700 hover:bg-teal-800 text-white font-semibold text-xs px-3.5 py-2 transition-colors"
+                    >
+                      Open in Email App
+                    </a>
+                    <button
+                      id="copy-request-btn"
+                      type="button"
+                      class="inline-flex items-center justify-center rounded-lg bg-white hover:bg-teal-100/60 text-teal-950 border border-teal-300 font-semibold text-xs px-3.5 py-2 transition-colors cursor-pointer"
+                    >
+                      Copy Request Details
+                    </button>
+                    <span id="copy-request-status" class="text-xs font-medium text-teal-800"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Visitor-Facing Intro Process Card -->
+          <aside class="lg:col-span-5 bg-brand-navy text-white rounded-2xl p-6 sm:p-8 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-teal-400">What Happens Next</span>
+                <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-white/10 text-teal-300">10-Min Intro</span>
+              </div>
+              <h3 class="mt-2 text-xl sm:text-2xl font-bold text-white">
+                How a Quick Technical Intro Works
+              </h3>
+              <p class="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                A focused conversation to confirm whether NW Contractor LLC is the right fit for your file-transfer stack, compliance goals, and timeline.
+              </p>
+
+              <div class="mt-6 space-y-5">
+                <div class="flex items-start gap-3.5">
+                  <div class="w-7 h-7 rounded-lg bg-teal-500/15 border border-teal-400/30 text-teal-300 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
+                    1
+                  </div>
+                  <div>
+                    <p class="text-sm font-semibold text-white">Share Your Bottleneck or Goal</p>
+                    <p class="text-xs text-slate-400 mt-0.5">Outline your MFT platform, partner feed, FileNet flow, or migration window.</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <div class="w-7 h-7 rounded-lg bg-teal-500/15 border border-teal-400/30 text-teal-300 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
+                    2
+                  </div>
+                  <div>
+                    <p class="text-sm font-semibold text-white">10-Minute Fit &amp; Schedule Check</p>
+                    <p class="text-xs text-slate-400 mt-0.5">Align on technical scope, security needs, and evening/weekend availability.</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <div class="w-7 h-7 rounded-lg bg-teal-500/15 border border-teal-400/30 text-teal-300 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
+                    3
+                  </div>
+                  <div>
+                    <p class="text-sm font-semibold text-white">Scoped Project or Retainer Plan</p>
+                    <p class="text-xs text-slate-400 mt-0.5">Move forward with clear milestones, deliverables, and transparent terms.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-7 pt-5 border-t border-slate-800 text-xs text-slate-300">
+              Prefer direct email? Reach out to
+              <!-- Replace contact@nwcontractorllc.example with your real business email -->
+              <a href="mailto:contact@nwcontractorllc.example" class="text-teal-400 hover:text-teal-300 font-semibold underline underline-offset-2">
+                contact@nwcontractorllc.example
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clean Footer -->
+  <footer class="bg-white border-t border-slate-200 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div>
+        <p class="text-sm font-bold text-slate-900">NW Contractor LLC</p>
+        <p class="text-xs text-slate-500 mt-1">
+          Managed File Transfer (MFT) &amp; FileNet Consulting &bull; Contact: <a href="mailto:contact@nwcontractorllc.example" class="text-teal-700 hover:underline">contact@nwcontractorllc.example</a>
+        </p>
+      </div>
+      <div class="text-xs text-slate-500 flex flex-wrap items-center gap-4">
+        <a href="#services" class="hover:text-slate-800 transition-colors">Services</a>
+        <a href="#approach" class="hover:text-slate-800 transition-colors">Approach</a>
+        <a href="#contact" class="hover:text-slate-800 transition-colors">Contact</a>
+        <span>&copy; <span id="copyright-year">2026</span> NW Contractor LLC. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      try {
+        // Replace with your real business email address before publishing
+        var BUSINESS_EMAIL = 'contact@nwcontractorllc.example';
+
+        // Set dynamic current year in footer
+        var yearEl = document.getElementById('copyright-year');
+        if (yearEl) {
+          yearEl.textContent = String(new Date().getFullYear());
+        }
+
+        // Mobile navigation toggle
+        var mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        var mobileMenu = document.getElementById('mobile-menu');
+        var iconOpen = document.getElementById('menu-icon-open');
+        var iconClose = document.getElementById('menu-icon-close');
+
+        if (mobileMenuBtn && mobileMenu) {
+          mobileMenuBtn.addEventListener('click', function () {
+            var isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+            mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
+            mobileMenu.classList.toggle('hidden');
+            if (iconOpen && iconClose) {
+              iconOpen.classList.toggle('hidden');
+              iconClose.classList.toggle('hidden');
+            }
+          });
+
+          var mobileLinks = mobileMenu.querySelectorAll('.mobile-nav-link');
+          mobileLinks.forEach(function (link) {
+            link.addEventListener('click', function () {
+              mobileMenuBtn.setAttribute('aria-expanded', 'false');
+              mobileMenu.classList.add('hidden');
+              if (iconOpen && iconClose) {
+                iconOpen.classList.remove('hidden');
+                iconClose.classList.add('hidden');
+              }
+            });
+          });
+        }
+
+        // Form & preset triggers
+        var form = document.getElementById('intro-form');
+        var nameInput = document.getElementById('full-name');
+        var companyInput = document.getElementById('company-name');
+        var emailInput = document.getElementById('work-email');
+        var engagementSelect = document.getElementById('engagement-type');
+        var messageInput = document.getElementById('project-message');
+        var errorBox = document.getElementById('form-error');
+        var confirmationBox = document.getElementById('confirmation-box');
+        var confirmationDetails = document.getElementById('confirmation-details');
+        var mailtoAction = document.getElementById('mailto-action');
+        var copyRequestBtn = document.getElementById('copy-request-btn');
+        var copyRequestStatus = document.getElementById('copy-request-status');
+
+        var latestPayloadText = '';
+
+        var presetTriggers = document.querySelectorAll('.preset-trigger');
+        presetTriggers.forEach(function (trigger) {
+          trigger.addEventListener('click', function () {
+            var presetType = trigger.getAttribute('data-preset-type');
+            if (presetType && engagementSelect) {
+              var optionExists = Array.prototype.some.call(engagementSelect.options, function (opt) {
+                return opt.value === presetType;
+              });
+              if (optionExists) {
+                engagementSelect.value = presetType;
+              }
+            }
+          });
+        });
+
+        function showError(msg) {
+          if (!errorBox) return;
+          errorBox.textContent = msg;
+          errorBox.classList.remove('hidden');
+        }
+
+        function clearError() {
+          if (!errorBox) return;
+          errorBox.textContent = '';
+          errorBox.classList.add('hidden');
+        }
+
+        function isValidEmail(val) {
+          return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+        }
+
+        if (form) {
+          form.addEventListener('submit', function (event) {
+            event.preventDefault();
+            clearError();
+
+            var nameVal = nameInput ? nameInput.value.trim() : '';
+            var companyVal = companyInput ? companyInput.value.trim() : '';
+            var emailVal = emailInput ? emailInput.value.trim() : '';
+            var typeVal = engagementSelect ? engagementSelect.value : '10-Min Intro Call';
+            var msgVal = messageInput ? messageInput.value.trim() : '';
+
+            if (!nameVal) {
+              showError('Please enter your name.');
+              if (nameInput) nameInput.focus();
+              return;
+            }
+            if (!companyVal) {
+              showError('Please enter your company or organization.');
+              if (companyInput) companyInput.focus();
+              return;
+            }
+            if (!emailVal || !isValidEmail(emailVal)) {
+              showError('Please enter a valid work email address.');
+              if (emailInput) emailInput.focus();
+              return;
+            }
+            if (!msgVal) {
+              showError('Please share a brief note about your project context or bottleneck.');
+              if (messageInput) messageInput.focus();
+              return;
+            }
+
+            var subject = '10-Min Intro Request: ' + companyVal + ' (' + typeVal + ')';
+            latestPayloadText =
+              '10-Min Intro Request — NW Contractor LLC\n' +
+              'Name: ' + nameVal + '\n' +
+              'Company: ' + companyVal + '\n' +
+              'Work Email: ' + emailVal + '\n' +
+              'Engagement Type: ' + typeVal + '\n' +
+              'Project Context: ' + msgVal;
+
+            if (confirmationDetails) {
+              confirmationDetails.textContent =
+                nameVal + ' (' + companyVal + ') — ' + typeVal + '. Use the button below to launch your email client or copy the request details.';
+            }
+            if (mailtoAction) {
+              mailtoAction.href =
+                'mailto:' + encodeURIComponent(BUSINESS_EMAIL) +
+                '?subject=' + encodeURIComponent(subject) +
+                '&body=' + encodeURIComponent(latestPayloadText);
+            }
+            if (copyRequestStatus) {
+              copyRequestStatus.textContent = '';
+            }
+            if (confirmationBox) {
+              confirmationBox.classList.remove('hidden');
+              confirmationBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+          });
+        }
+
+        if (copyRequestBtn) {
+          copyRequestBtn.addEventListener('click', function () {
+            if (!latestPayloadText) return;
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(latestPayloadText).then(function () {
+                if (copyRequestStatus) copyRequestStatus.textContent = 'Copied to clipboard.';
+              }).catch(function () {
+                if (copyRequestStatus) copyRequestStatus.textContent = 'Select and copy details manually.';
+              });
+            }
+          });
+        }
+      } catch (err) {
+        // Fail silently in constrained environments
+      }
+    })();
+  </script>
+</body>
+</html>
